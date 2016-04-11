@@ -1,0 +1,4 @@
+
+
+Angular 2 核心模块剖析
+http://mp.weixin.qq.com/s?__biz=MzIzMzEzODYwOA==&mid=417397225&idx=1&sn=99fc7f7401606c3a47b31b88827c9239
