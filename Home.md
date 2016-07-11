@@ -10,5 +10,5 @@ http://www.digitaling.com/articles/24036.html
 https://unsplash.com
 https://pixabay.com
 
-# ue教程、资料
+# ued教程、资料
 http://meia.me/course/list
