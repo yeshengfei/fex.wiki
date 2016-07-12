@@ -12,3 +12,6 @@ https://pixabay.com
 
 # ued教程、资料
 http://meia.me/course/list
+
+# web移动小细节汇总
+http://www.cnblogs.com/PeunZhang/p/3407453.html
