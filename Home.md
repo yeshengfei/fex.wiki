@@ -18,3 +18,6 @@ http://www.cnblogs.com/PeunZhang/p/3407453.html
 
 # 跟着9张思维导图学习Javascript
 http://www.html5cn.org/article-9502-1.html
+
+# html调试技巧
+http://www.html5cn.org/article-9496-1.html
