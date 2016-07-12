@@ -15,3 +15,6 @@ http://meia.me/course/list
 
 # web移动小细节汇总
 http://www.cnblogs.com/PeunZhang/p/3407453.html
+
+# 跟着9张思维导图学习Javascript
+http://www.html5cn.org/article-9502-1.html
