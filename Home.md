@@ -21,3 +21,6 @@ http://www.html5cn.org/article-9502-1.html
 
 # html调试技巧
 http://www.html5cn.org/article-9496-1.html
+
+# 常用思维模式大全
+http://36kr.com/p/5049291.html
