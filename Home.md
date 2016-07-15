@@ -24,3 +24,6 @@ http://www.html5cn.org/article-9496-1.html
 
 # 常用思维模式大全
 http://36kr.com/p/5049291.html
+
+####### 跨域请求资源手法
+http://rickgray.me/2015/09/03/solutions-to-cross-domain-in-browser.html
